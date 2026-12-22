@@ -6,121 +6,143 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@600;700&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--g:max(5vw,20px);--e:cubic-bezier(.2,.75,.2,1);--d:'Saira Extra Condensed','Arial Narrow',sans-serif}
-*{box-sizing:border-box;min-width:0;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}html.lock{overflow:hidden}
-body{background:#000;color:#fff;font:400 17px/1.55 Saira,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--d);font-weight:700;line-height:.92;letter-spacing:-.005em;text-wrap:balance}
-h1{font-size:clamp(52px,8.6vw,132px)}h2{font-size:clamp(48px,7vw,108px)}p{max-width:52ch;text-wrap:pretty}img{display:block}
-button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-.b{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:99px;font-weight:600;text-decoration:none;white-space:nowrap;transition:transform .25s var(--e),background-color .2s}.b:active{transform:scale(.97)}
-.wh{background:#fff;color:#000}.wh:hover{background:#e4e4e4}.bk{background:#000;color:#fff}.bk:hover{background:#2a2a2a}.gn{background:#127a3b;color:#fff}.gn:hover{background:#0d602e}
-:focus-visible{outline:3px solid #4c9bff;outline-offset:3px}[hidden]{display:none!important}
-nav{position:fixed;z-index:20;top:max(12px,env(safe-area-inset-top));left:12px;right:12px;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 8px 0 22px;border-radius:99px;background:rgba(16,16,16,.6);-webkit-backdrop-filter:blur(22px) saturate(1.7);backdrop-filter:blur(22px) saturate(1.7);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.25)}
-nav>a{font:700 25px/1 var(--d);color:#fff;text-decoration:none;white-space:nowrap}nav div{display:flex;align-items:center;gap:6px}nav div a{color:#fff;text-decoration:none;padding:12px 14px;font-weight:500;font-size:16px}nav .b{min-height:44px;padding:0 20px;font-size:16px}
+:root{color-scheme:light;--g:max(4.5vw,20px);--e:cubic-bezier(.2,.75,.2,1);--d:'Saira Extra Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0;margin:0}html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}html.lock{overflow:hidden}
+body{background:#fff;color:#000;font:400 17px/1.5 Saira,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--d);font-weight:700;line-height:.94;text-wrap:balance}h2{font-size:clamp(44px,5.4vw,80px)}p{max-width:52ch;text-wrap:pretty}img{display:block}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 28px;border-radius:99px;font-weight:600;text-decoration:none;white-space:nowrap;transition:transform .2s var(--e),background-color .2s}.b:active{transform:scale(.96)}
+.wh{background:#fff;color:#000}.wh:hover{background:#e6e6e6}.bk{background:#000;color:#fff}.bk:hover{background:#2b2b2b}.gn{background:#127a3b;color:#fff}.gn:hover{background:#0d602e}
+:focus-visible{outline:3px solid #2f86ff;outline-offset:3px}[hidden]{display:none!important}
+nav{position:fixed;z-index:20;top:max(10px,env(safe-area-inset-top));left:10px;right:10px;height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 7px 0 20px;border-radius:99px;color:#fff;background:rgba(12,12,12,.5);-webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);box-shadow:inset 0 0 0 1px #fff3,inset 0 1px 0 #fff4}
+nav>a{font:700 25px/1 var(--d);color:#fff;text-decoration:none;white-space:nowrap}nav div{display:flex;align-items:center;gap:4px}nav div a{color:#fff;text-decoration:none;padding:12px 14px;font-weight:500;font-size:16px}nav .b{min-height:44px;padding:0 20px;font-size:16px}
 @media(max-width:760px){nav div a{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
-<nav><a href="#topo">Camisas do Galo</a><div><a href="#camisas">Camisas</a><a href="#etiquetas">Etiquetas</a><a href="#comprar">Como comprar</a><button type="button" class="b wh" data-open>Pedido<span data-n></span></button></div></nav>
+<nav><a href="#topo">1.627 camisas do Galo</a><div><a href="#catalogo">Buscar por tamanho</a><a href="#etiquetas">Etiquetas</a><a href="#comprar">Como comprar</a><button type="button" class="b wh" data-open>Pedido<span data-n></span></button></div></nav>
 <style>
-#topo{min-height:100svh;display:flex;flex-direction:column}
-#st{flex:1;display:flex;min-height:52svh;overflow:hidden}
-#st button{position:relative;flex:1 1 0;overflow:hidden;padding:0;transition:flex-grow .8s var(--e)}#st button.on{flex-grow:5.5}
-#st img{position:absolute;top:0;left:50%;height:100%;width:max(100%,46vw);max-width:none;object-fit:cover;object-position:50% 22%;transform:translateX(-50%) scale(1.02);filter:brightness(.72);transition:filter .6s}
-#st .on img{filter:none}#st span{position:absolute;left:18px;bottom:16px;text-align:left;color:#fff;font:700 clamp(26px,2.6vw,40px)/1 var(--d);white-space:nowrap;opacity:0;transition:opacity .25s;text-shadow:0 1px 14px #000a}
-#st button::after{content:"";position:absolute;inset:60% 0 0;background:linear-gradient(#0000,#000b);opacity:0;transition:opacity .4s}#st .on::after{opacity:1}#st .on span{opacity:1;transition-delay:.35s;z-index:1}
-#st small{display:block;font:500 15px/1.4 Saira,Arial}
-.ti{padding:clamp(24px,3.4vw,48px) var(--g) clamp(28px,3.4vw,48px);display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px 6vw;align-items:end}.ti p{color:#cfcfcf;margin-bottom:22px}
-@media(max-width:760px){.ti{grid-template-columns:1fr;gap:16px}#st img{width:max(100%,74vw)}#st button.on{flex-grow:9}.ti p{margin-bottom:18px}}
+#topo{position:relative;height:100svh;min-height:600px;max-height:1100px;background:#111;color:#fff;overflow:hidden}
+#sg{height:100%;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}#sg::-webkit-scrollbar{display:none}
+.sl{position:relative;flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;background:var(--c);color:var(--t)}
+.sl>img{position:absolute;right:0;top:0;width:64%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.14);transition:transform 1.6s var(--e)}.sl.on>img{transform:scale(1.02)}
+.sl::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--c) 36%,color-mix(in srgb,var(--c) 70%,transparent) 48%,transparent 66%)}
+.in{position:absolute;z-index:1;left:var(--g);bottom:150px;width:min(46vw,620px)}
+.in h2{font-size:clamp(68px,9.4vw,150px);line-height:.84;transition:transform .9s var(--e),opacity .5s;transform:translateX(50px);opacity:0}.on .in h2{transform:none;opacity:1}
+.in p{margin:20px 0 24px;font-size:18px;max-width:40ch}.in .b{background:var(--t);color:var(--c)}
+#topo h1{position:absolute;z-index:2;left:var(--g);top:100px;font-size:clamp(23px,1.9vw,28px);line-height:1.05;max-width:13em;transition:color .5s}
+#rl{position:absolute;z-index:3;left:var(--g);right:var(--g);bottom:22px;display:flex;align-items:flex-end;gap:10px;overflow-x:auto;scrollbar-width:none;padding:6px 4px}#rl::-webkit-scrollbar{display:none}
+#rl button{flex:0 0 74px;height:92px;border-radius:12px;overflow:hidden;opacity:.86;box-shadow:0 0 0 1px #fff6;transition:flex-basis .5s var(--e),opacity .3s,box-shadow .3s}#rl button:hover{opacity:1}#rl .on{flex-basis:124px;opacity:1;box-shadow:0 0 0 3px #fff}#rl img{width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.sl>img{width:100%;height:66%;object-position:50% 50%}.sl::after{background:linear-gradient(#0005,#0000 16%,transparent 34%,color-mix(in srgb,var(--c) 82%,transparent) 54%,var(--c) 65%)}.in{left:20px;right:20px;width:auto;bottom:122px}.in h2{font-size:clamp(58px,17vw,84px)}.in p{margin:10px 0 16px;font-size:16px;line-height:1.4}.in .b{min-height:50px}#topo h1{width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#rl{left:16px;right:0;bottom:12px}#rl button{flex-basis:56px;height:72px}#rl .on{flex-basis:92px}}
 </style>
-<header id="topo"><div id="st" aria-label="Modelos"></div><div class="ti"><h1>1.627 camisas do Galo prontas para a sua loja</h1><div><p>Oficiais Adidas, novas, das temporadas 2022 a 2024. Você escolhe modelo, tamanho e quantidade.</p><a class="b wh" href="#camisas">Ver as camisas</a></div></div></header>
+<header id="topo"><h1>1.627 camisas oficiais Adidas, novas, para lojistas</h1><div id="sg" tabindex="0" aria-label="Camisas do lote, deslize para o lado"></div><div id="rl" aria-label="Escolher camisa"></div></header>
 <style>
-.m{background:var(--c);color:var(--t);display:grid;grid-template-columns:1fr 1fr;scroll-margin-top:0}.m:nth-child(even) .ph{order:2}
-.ph{position:relative;overflow:hidden;min-height:min(100svh,900px)}.ph .big{position:absolute;inset:0;width:100%;height:100%;padding:0;cursor:zoom-in}.ph .big img{position:absolute;top:-8%;left:0;width:100%;height:116%;object-fit:cover;will-change:transform}
-.th{position:absolute;right:16px;bottom:16px;display:flex;gap:8px}.th button{width:84px;height:84px;padding:0;border-radius:12px;overflow:hidden;box-shadow:0 0 0 2px #fff;cursor:zoom-in}.th img{width:100%;height:100%;object-fit:cover}
-.tx{padding:clamp(40px,6vw,96px) clamp(20px,5vw,88px);align-self:center}.tx h2{margin-bottom:14px}.tx>p{margin-bottom:26px}
-.sz{border-top:1px solid color-mix(in srgb,currentColor 28%,transparent);padding:14px 0;display:grid;grid-template-columns:minmax(64px,1fr) auto;gap:6px 14px;align-items:center}
-.sz b{font:700 46px/.9 var(--d)}.sz b i{font:500 16px/1 Saira,Arial;margin-left:6px}.sz>span{grid-column:1/-1;display:flex;align-items:center;gap:12px;font-size:15px}.sz u{height:5px;border-radius:9px;background:currentColor;width:calc(var(--w)*.68);min-width:5px;text-decoration:none}
-.q{display:flex;align-items:center;gap:4px}.q button{height:46px;min-width:46px;border-radius:99px;font-weight:600;font-size:17px;padding:0 6px;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,currentColor 45%,transparent);transition:background-color .15s}.q button:hover{background:color-mix(in srgb,currentColor 14%,transparent)}.q .x{padding:0 12px}
-.q input{width:56px;height:46px;border:0;background:none;text-align:center;font:700 30px/1 var(--d);appearance:textfield;-moz-appearance:textfield;border-radius:8px}.q input::-webkit-inner-spin-button{display:none}
-@media(max-width:860px){.m{grid-template-columns:1fr}.m:nth-child(even) .ph{order:0}.ph{min-height:0;aspect-ratio:4/4.6}.tx{padding:32px 20px 52px;width:100%}}
-.ex{background:#fff;color:#000;padding:clamp(56px,8vw,120px) var(--g)}.ex .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 6vw;margin-top:36px}.ex h3{font-size:44px;margin-bottom:8px}.ex .two p{margin-bottom:18px}.ex a{color:inherit;font-weight:600}
+#catalogo{padding:clamp(56px,7vw,110px) var(--g)}.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 40px}
+#ft{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:28px calc(var(--g)*-1) 28px;padding:4px var(--g)}#ft::-webkit-scrollbar{display:none}#ft button{flex:none;min-width:58px;height:58px;padding:0 20px;border-radius:14px;background:#ededed;font:700 28px/1 var(--d);transition:background-color .2s,color .2s}#ft button:hover{background:#dcdcdc}#ft [aria-pressed=true]{background:#000;color:#fff}
+#gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 16px}@media(max-width:900px){#gr{grid-template-columns:1fr 1fr;gap:28px 12px}}
+.cd{text-align:left;display:block;width:100%;align-self:start}.cd .im{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--c)}.cd img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--e)}.cd:hover img{transform:scale(1.05)}
+.cd h3{font-size:clamp(27px,2.7vw,40px);margin:14px 0 4px}.cd p{color:#555;font-size:16px;line-height:1.35}.cd .ad{position:absolute;left:10px;top:10px;background:#fff;color:#000;border-radius:99px;padding:5px 12px;font-weight:600;font-size:15px}
+.nf{display:grid;place-content:center;height:100%;color:#fff;padding:16px;font:700 clamp(28px,3vw,44px)/.95 var(--d);text-align:center;background:repeating-linear-gradient(90deg,#000 0 12.5%,#232323 12.5% 25%)}
 </style>
-<main><div id="camisas"></div>
-<section class="ex"><h2>Mais dois modelos no lote</h2><div class="two" id="ex"></div></section>
+<main><section id="catalogo"><div class="hd"><h2>Qual tamanho falta na sua loja?</h2><p id="ct" aria-live="polite"></p></div><div id="ft" role="group" aria-label="Filtrar por tamanho"></div><div id="gr"></div></section>
 <style>
-.stk{position:relative;height:min(92svh,820px);overflow:hidden;display:flex;align-items:flex-end}.stk img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;object-position:45% 50%;will-change:transform}.stk::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 30%,#000d)}.stk h2{position:relative;z-index:1;padding:0 var(--g) clamp(32px,5vw,72px);max-width:13em}
-#etiquetas{padding:clamp(56px,8vw,120px) 0}#etiquetas>h2,#etiquetas>p{margin:0 var(--g)}#etiquetas>p{color:#cfcfcf;margin-top:16px}
-.tg{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px var(--g) 10px;scroll-padding:0 var(--g);scrollbar-width:none}.tg::-webkit-scrollbar{display:none}.tg button{flex:0 0 min(76vw,400px);flex-grow:1;scroll-snap-align:start;padding:0;text-align:left;cursor:zoom-in}.tg img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}.tg b{display:block;font:700 34px/1 var(--d);margin-top:14px}.tg span{color:#cfcfcf}
-#comprar{background:#fff;color:#000;padding:clamp(56px,8vw,120px) var(--g)}#comprar ol{list-style:none;padding:0;margin:44px 0 64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:36px 5vw;counter-reset:n}#comprar li{counter-increment:n;border-top:4px solid #000;padding-top:16px}#comprar li::before{content:counter(n);font:700 84px/.9 var(--d);display:block;margin-bottom:12px}#comprar h3{font-size:34px;margin-bottom:8px}
+.stk{position:relative;height:min(88svh,780px);overflow:hidden;display:flex;align-items:flex-end;color:#fff;background:#000}.stk img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;object-position:45% 50%;will-change:transform}.stk::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 30%,#000d)}.stk h2{position:relative;z-index:1;padding:0 var(--g) clamp(32px,5vw,72px);max-width:13em}
+#etiquetas{background:#000;color:#fff;padding:clamp(56px,7vw,110px) 0}#etiquetas>h2,#etiquetas>p{margin:0 var(--g)}#etiquetas>p{color:#cfcfcf;margin-top:16px}
+.tg{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px var(--g) 8px;scroll-padding:0 var(--g);scrollbar-width:none}.tg::-webkit-scrollbar{display:none}.tg button{flex:1 0 min(72vw,380px);scroll-snap-align:start;text-align:left;cursor:zoom-in}.tg img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}.tg b{display:block;font:700 34px/1 var(--d);margin-top:14px}.tg span{color:#cfcfcf}
+#comprar{padding:clamp(56px,7vw,110px) var(--g)}#comprar ol{list-style:none;padding:0;margin:40px 0 56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:32px 5vw;counter-reset:n}#comprar li{counter-increment:n;border-top:4px solid #000;padding-top:14px}#comprar li::before{content:counter(n);font:700 76px/.9 var(--d);display:block;margin-bottom:10px}#comprar h3{font-size:34px;margin-bottom:8px}
 details{border-top:1px solid #0003}details:last-child{border-bottom:1px solid #0003}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font:700 30px/1.05 var(--d)}summary::-webkit-details-marker{display:none}summary::after{content:"+";font:400 32px/1 Saira}details[open] summary::after{content:"−"}details p{padding-bottom:22px}
-footer{background:#000;padding:clamp(64px,9vw,140px) var(--g) 130px;position:relative;overflow:hidden}footer p{margin:18px 0 26px;color:#cfcfcf}footer div{display:flex;flex-wrap:wrap;gap:12px}footer small{display:block;margin-top:56px;color:#a8a8a8;font-size:14px;max-width:70ch}.ol{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #fff8}
+footer{background:#b30c22;color:#fff;padding:clamp(64px,8vw,130px) var(--g) 130px}footer p{margin:18px 0 26px}footer div{display:flex;flex-wrap:wrap;gap:12px}footer small{display:block;margin-top:48px;font-size:14px;max-width:70ch}.ol{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
 </style>
 <section class="stk"><img data-px loading="lazy" src="img/estoque.jpg" alt="Prateleiras cheias de camisas do Atlético"><h2>Estoque na prateleira, pronto para sair</h2></section>
-<section id="etiquetas"><h2>Confira pela etiqueta</h2><p>Cada código abaixo está na etiqueta original da Adidas. Você também pode ver as peças pessoalmente antes de fechar.</p><div class="tg" id="tg" tabindex="0" aria-label="Fotos das etiquetas"></div></section>
+<section id="etiquetas"><h2>Confira pela etiqueta</h2><p>Cada código abaixo está na etiqueta original da Adidas. Você também pode ver as peças pessoalmente antes de fechar.</p><div class="tg" id="tg"></div></section>
 <section id="comprar"><h2>Como comprar</h2><ol><li><h3>Monte o pedido</h3><p>Escolha modelos, tamanhos e quantidades nesta página. Não há lote mínimo.</p></li><li><h3>Receba a proposta</h3><p>O pedido chega no WhatsApp do João Gabriel, que confirma o estoque e passa o valor.</p></li><li><h3>Veja e retire</h3><p>Confira as peças, combine pagamento e entrega e leve para a loja.</p></li></ol>
 <details><summary>Por que estas camisas não voltam?</summary><p>A Nike passou a vestir o Galo em 2026. As peças da Adidas são de um período encerrado, o que atrai torcedor e colecionador.</p></details>
 <details><summary>2GG é o mesmo que GG?</summary><p>Não. Na numeração da Adidas, 2GG é o 2XL, um tamanho acima do GG.</p></details>
 <details><summary>Tem condição por quantidade?</summary><p>Sim. O valor é conversado conforme o volume, por isso vale mandar o pedido com todas as quantidades.</p></details>
 <details><summary>Posso levar o lote inteiro?</summary><p>Pode. Avise pelo WhatsApp para receber uma proposta pelo lote fechado.</p></details></section></main>
-<footer><h2>Sua próxima arara começa aqui</h2><p>Fale com João Gabriel, (31) 2181-0827.</p><div><button type="button" class="b wh" data-open>Abrir meu pedido</button><a class="b ol" href="https://wa.me/553121810827?text=Oi%2C%20Jo%C3%A3o%20Gabriel.%20Quero%20uma%20proposta%20pelo%20lote%20inteiro%20do%20Galo">Quero o lote inteiro</a></div><small>Venda independente, sem vínculo com o Clube Atlético Mineiro ou com a Adidas. Estoque sujeito a venda prévia.</small></footer>
+<footer><h2>Monte o pedido e receba a proposta</h2><p>Fale com João Gabriel, (31) 2181-0827.</p><div><button type="button" class="b wh" data-open>Abrir meu pedido</button><a class="b ol" href="https://wa.me/553121810827?text=Oi%2C%20Jo%C3%A3o%20Gabriel.%20Quero%20uma%20proposta%20pelo%20lote%20inteiro%20do%20Galo">Quero o lote inteiro</a></div><small>Venda independente, sem vínculo com o Clube Atlético Mineiro ou com a Adidas. Estoque sujeito a venda prévia.</small></footer>
 <style>
-#pill{position:fixed;z-index:15;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translate(-50%,130px);transition:transform .5s var(--e);box-shadow:0 8px 30px #0007,inset 0 0 0 1px #fff4;visibility:hidden}#pill.on{transform:translate(-50%,0);visibility:visible}
+#pill{position:fixed;z-index:15;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translate(-50%,130px);transition:transform .5s var(--e);box-shadow:0 8px 30px #0006,inset 0 0 0 1px #fff4;visibility:hidden}#pill.on{transform:translate(-50%,0);visibility:visible}
 dialog{border:0;padding:0;color:#000;background:#fff}dialog::backdrop{background:#000b}
 #pd{margin:0 0 0 auto;height:100dvh;max-height:none;width:min(480px,100vw);max-width:none}#pd[open]{display:flex;flex-direction:column;animation:in .4s var(--e)}@keyframes in{from{transform:translateX(60px);opacity:0}}
-#pd header{display:flex;justify-content:space-between;align-items:center;padding:20px 24px}#pd header h2{font-size:46px}#pd header button{min-height:44px;padding:0 6px;font-weight:600;text-decoration:underline}
-#li{flex:1;overflow:auto;padding:0 24px}#li .r{display:grid;grid-template-columns:56px 1fr auto auto;gap:12px;align-items:center;border-top:1px solid #0002;padding:12px 0}#li img{width:56px;height:56px;object-fit:cover;border-radius:6px}#li .r b{font:700 26px/1 var(--d)}#li .r span{font-size:15px;display:block;line-height:1.3}#li .r button{min-height:44px;text-decoration:underline;font-size:15px}
-#pd form{padding:18px 24px max(22px,env(safe-area-inset-bottom));background:#efefef;display:grid;gap:10px}#pd label{font-size:15px;font-weight:500}#pd form input{display:block;width:100%;height:48px;border:1px solid #777;border-radius:8px;padding:0 14px;background:#fff;font-size:16px;margin-top:4px}
-#bx{background:#000;margin:auto;max-width:96vw;border-radius:10px;overflow:hidden}#bx img{max-height:80dvh;max-width:96vw;width:auto}#bx div{display:flex;justify-content:space-between;padding:8px}#bx button{color:#fff;min-height:46px;padding:0 16px;font-weight:600}
+#pd header{display:flex;justify-content:space-between;align-items:center;padding:20px 24px}#pd header h2{font-size:46px}.tx{min-height:44px;font-weight:600;text-decoration:underline}
+#li{flex:1;overflow:auto;padding:0 24px}#li .r{display:grid;grid-template-columns:56px 1fr auto auto;gap:12px;align-items:center;border-top:1px solid #0002;padding:12px 0}#li img,#li .r>i{width:56px;height:56px;object-fit:cover;border-radius:8px;background:#000}#li .r b{font:700 26px/1 var(--d)}#li .r span{font-size:15px;display:block;line-height:1.3}#li .r button{min-height:44px;text-decoration:underline;font-size:15px}
+#pd form{padding:18px 24px max(22px,env(safe-area-inset-bottom));background:#efefef;display:grid;gap:10px}#pd label{font-size:15px;font-weight:500}#pd form input{display:block;width:100%;height:48px;border:1px solid #777;border-radius:10px;padding:0 14px;background:#fff;font-size:16px;margin-top:4px}
+#pr{margin:auto;width:min(1080px,96vw);max-width:none;max-height:92dvh;border-radius:22px;overflow:hidden}#pr[open]{display:grid;grid-template-columns:1fr 1fr;animation:up .45s var(--e)}@keyframes up{from{transform:translateY(60px);opacity:0}}
+#pg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:var(--c)}#pg::-webkit-scrollbar{display:none}#pg button{flex:0 0 100%;scroll-snap-align:start;cursor:zoom-in}#pg img{width:100%;height:100%;object-fit:cover}#pg .nf{flex:0 0 100%}#pg .nf a{font:600 16px/1.4 Saira,Arial;color:#fff;margin-top:14px;padding:10px}
+.gl{position:relative;height:min(92dvh,720px)}.gl #pg{height:100%}.gl>div:last-child{position:absolute;right:14px;bottom:14px;display:flex;gap:8px}.gl>div:last-child button{width:46px;height:46px;border-radius:99px;background:#fff;font-size:22px;line-height:1}
+.dt{display:flex;flex-direction:column;max-height:min(92dvh,720px)}.dt>div{overflow:auto;padding:30px 32px 10px;flex:1}.dt h2{font-size:clamp(42px,4.4vw,62px);padding-right:60px}.dt p{margin:10px 0 18px;color:#444}.dt footer{all:unset;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 32px max(16px,env(safe-area-inset-bottom));border-top:1px solid #0002}.dt footer b{font:700 27px/1 var(--d)}
+#pc{position:absolute;z-index:2;right:16px;top:16px;width:46px;height:46px;border-radius:99px;background:#fff;box-shadow:0 0 0 1px #0002;font-size:24px;line-height:1}
+.sz{border-top:1px solid #0002;padding:12px 0;display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center}.sz b{font:700 42px/.9 var(--d)}.sz b i{font:500 16px/1 Saira,Arial;margin-left:6px}.sz small{display:block;font:400 15px/1.3 Saira,Arial;color:#555;margin-top:5px}.sz.hl{background:#fff3b8;margin:0 -12px;padding:12px;border-radius:12px}
+.q{display:flex;align-items:center;background:#ededed;border-radius:99px;padding:4px}.q button{height:44px;min-width:44px;border-radius:99px;font-weight:600;font-size:18px}.q button:hover{background:#d6d6d6}.q .x{background:#000;color:#fff;font-size:16px;min-width:50px}.q .x:hover{background:#333}
+.q input{width:54px;height:44px;border:0;background:none;text-align:center;font:700 28px/1 var(--d);appearance:textfield;-moz-appearance:textfield;border-radius:8px}.q input::-webkit-inner-spin-button{display:none}
+@media(max-width:760px){#pr{margin:auto 0 0;width:100vw;border-radius:22px 22px 0 0;max-height:94dvh}#pr[open]{grid-template-columns:1fr;grid-template-rows:34dvh minmax(0,1fr);height:94dvh}.gl{height:34dvh}.dt{max-height:none;min-height:0}.dt>div{padding:22px 20px 8px}.dt h2{padding:0}.dt footer{padding:12px 20px max(14px,env(safe-area-inset-bottom))}}
+#bx{background:#000;margin:auto;max-width:96vw;border-radius:12px;overflow:hidden}#bx img{max-height:80dvh;max-width:96vw;width:auto}#bx div{display:flex;justify-content:space-between;padding:8px}#bx button{color:#fff;min-height:46px;padding:0 16px;font-weight:600}
 </style>
-<button type="button" class="b wh" id="pill" data-open></button>
-<dialog id="pd" aria-labelledby="ph"><header><h2 id="ph">Seu pedido</h2><button type="button" data-x>Fechar</button></header><div id="li"></div><form id="fm"><label>Nome da loja<input id="lj" autocomplete="organization" maxlength="60"></label><label>Cidade<input id="cd" autocomplete="address-level2" maxlength="60"></label><a class="b gn" id="go" href="https://wa.me/553121810827">Enviar pelo WhatsApp</a></form></dialog>
+<button type="button" class="b bk" id="pill" data-open></button>
+<dialog id="pr" aria-labelledby="pt"><button type="button" id="pc" data-x aria-label="Fechar">×</button><div class="gl"><div id="pg"></div><div id="ga"><button type="button" data-g="-1" aria-label="Foto anterior">‹</button><button type="button" data-g="1" aria-label="Próxima foto">›</button></div></div><div class="dt"><div><h2 id="pt"></h2><p id="ps"></p><div id="pz"></div></div><footer><b id="pq"></b><button type="button" class="b bk" data-x>Pronto</button></footer></div></dialog>
+<dialog id="pd" aria-labelledby="ph"><header><h2 id="ph">Seu pedido</h2><button type="button" class="tx" data-x>Fechar</button></header><div id="li"></div><form id="fm"><label>Nome da loja<input id="lj" autocomplete="organization" maxlength="60"></label><label>Cidade<input id="cd" autocomplete="address-level2" maxlength="60"></label><a class="b gn" id="go" href="https://wa.me/553121810827">Enviar pelo WhatsApp</a></form></dialog>
 <dialog id="bx" aria-label="Foto ampliada"><img id="bi" alt=""><div><button type="button" id="bp">Anterior</button><button type="button" data-x>Fechar</button><button type="button" id="bn">Próxima</button></div></dialog>
 <script>{
-const $=i=>document.getElementById(i),Q=(s,r=document)=>[...r.querySelectorAll(s)],wa=t=>'https://wa.me/553121810827?text='+encodeURIComponent(t);
+const $=i=>document.getElementById(i),Q=(s,r=document)=>[...r.querySelectorAll(s)],wa=t=>'https://wa.me/553121810827?text='+encodeURIComponent(t),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const D=[
-{n:'Goleiro vermelha',y:2024,s:'Goleiro',k:'vermelha',c:'#b30c22',t:'#fff',d:'O modelo com mais peças do lote. Vermelha com detalhes em verde-limão, em P, M e G.',f:['macro-vermelha','vermelha','vermelha-etiqueta'],g:{P:231,M:530,G:50}},
-{n:'Jogo 3 dourada',y:2022,s:'Dourada',k:'dourada',c:'#d2b984',t:'#000',d:'A terceira camisa de 2022, com desenho em linhas no tecido e escudo bordado.',f:['macro-dourada','dourada','dourada-etiqueta'],g:{'2GG':90,'3GG':92}},
-{n:'Jogo 1 listrada',y:2022,s:'Listrada',k:'listrada',c:'#000',t:'#fff',d:'A camisa principal, em preto e branco, com as três listras da Adidas no ombro.',f:['macro-listrada','listrada','listrada-etiqueta'],g:{P:45,'2GG':118,'3GG':2}},
-{n:'Jogo 2 branca',y:2023,s:'Branca',k:'branca',c:'#f1f1f1',t:'#000',d:'A reserva de 2023, branca com mangas em cinza-chumbo.',f:['macro-branca','branca','branca-gola'],g:{P:13,'3GG':36}},
-{n:'Goleiro toda preta',y:2023,s:'Preta',k:'preta',c:'#23272b',t:'#fff',d:'Preta da gola à barra, com textura no tecido. Só 20 peças, todas 3GG.',f:['macro-preta','preta'],g:{'3GG':20}},
-{n:'Manto da Massa',y:0,s:'Manto',k:'manto',c:'#501527',t:'#fff',d:'Cor vinho, com o galo, o escudo antigo e o selo do goleiro Victor. Tamanhos grandes, do 3GG ao 5GG.',f:['macro-manto','manto'],g:{'3GG':8,'4GG':14,'5GG':20}},
-{n:'Manto da Massa infantil',y:0,s:'Infantil',k:'infantil',c:'#e9dfc6',t:'#000',d:'O mesmo manto em versão infantil, com gola polo e punhos em creme.',f:['macro-infantil','manto-infantil'],g:{PP:1,'2 anos':27,'4 anos':4,'6 anos':16,'8 anos':29,'10 anos':21}},
+{n:'Goleiro vermelha',y:2024,s:'Goleiro',k:'vermelha',c:'#b30c22',t:'#fff',d:'O modelo com mais peças do lote. Vermelha com detalhes em verde-limão, em P, M e G.',f:['close-vermelha','vermelha','vermelha-etiqueta'],g:{P:231,M:530,G:50}},
+{n:'Jogo 3 dourada',y:2022,s:'Dourada',k:'dourada',c:'#d2b984',t:'#000',d:'A terceira camisa de 2022, com desenho em linhas no tecido e escudo bordado.',f:['close-dourada','dourada','dourada-etiqueta'],g:{'2GG':90,'3GG':92}},
+{n:'Jogo 1 listrada',y:2022,s:'Listrada',k:'listrada',c:'#000',t:'#fff',d:'A camisa principal, em preto e branco, com as três listras da Adidas no ombro.',f:['close-listrada','listrada','listrada-etiqueta'],g:{P:45,'2GG':118,'3GG':2}},
+{n:'Jogo 2 branca',y:2023,s:'Branca',k:'branca',c:'#f1f1f1',t:'#000',d:'A reserva de 2023, branca com mangas em cinza-chumbo.',f:['close-branca','branca','branca-gola'],g:{P:13,'3GG':36}},
+{n:'Goleiro toda preta',y:2023,s:'Preta',k:'preta',c:'#23272b',t:'#fff',d:'Preta da gola à barra, com textura no tecido. Só 20 peças, todas 3GG.',f:['close-preta','preta'],g:{'3GG':20}},
+{n:'Manto da Massa',y:0,s:'Manto',k:'manto',c:'#501527',t:'#fff',d:'Cor vinho, com o galo, o escudo antigo e o selo do goleiro Victor. Tamanhos grandes, do 3GG ao 5GG.',f:['close-manto','manto'],g:{'3GG':8,'4GG':14,'5GG':20}},
+{n:'Manto da Massa infantil',y:0,s:'Infantil',k:'infantil',c:'#e9dfc6',t:'#000',d:'O mesmo manto em versão infantil, com gola polo e punhos em creme.',f:['close-infantil','manto-infantil'],g:{PP:1,'2 anos':27,'4 anos':4,'6 anos':16,'8 anos':29,'10 anos':21}},
 {n:'Feminina Jogo 1',y:2023,g:{GG:54,'2GG':94}},{n:'Tradicional',y:2023,g:{'2GG':78,'3GG':34}}];
-const nm=d=>d.n+(d.y?' '+d.y:''),pc=q=>q.toLocaleString('pt-BR')+(q==1?' peça':' peças'),S=[];
-const sizes=(d,m)=>{const mx=Math.max(...Object.values(d.g));return Object.entries(d.g).map(([s,q])=>{const i=S.push({m,s,q,v:0})-1,l=nm(d)+' '+s;return `<div class="sz"><b>${s.replace(' anos','<i>anos</i>')}</b><div class="q"><button type="button" data-i="${i}" data-d="-1" aria-label="Tirar 1 de ${l}">−</button><input id="q${i}" type="number" inputmode="numeric" min="0" max="${q}" value="0" aria-label="Quantidade de ${l}"><button type="button" data-i="${i}" data-d="1" aria-label="Somar 1 de ${l}">+</button><button type="button" class="x" data-i="${i}" data-d="10" aria-label="Somar 10 de ${l}">+10</button></div><span><u style="--w:${q/mx*100}%"></u>${pc(q)}</span></div>`}).join('')};
-const im=f=>`img/${f}.jpg`,main=D.filter(d=>d.f);
-$('st').innerHTML=main.slice(0,6).map((d,i)=>`<button type="button" class="${i?'':'on'}" data-s="${i}" aria-label="${nm(d)}, ${pc(Object.values(d.g).reduce((a,b)=>a+b))}"><img src="${im(d.f[0])}" alt=""><span>${d.n}<small>${pc(Object.values(d.g).reduce((a,b)=>a+b))}</small></span></button>`).join('');
-$('camisas').innerHTML=main.map((d,m)=>`<section class="m" id="m-${d.k}" style="--c:${d.c};--t:${d.t}"><div class="ph"><button type="button" class="big" data-m="${m}" data-f="0" aria-label="Ampliar ${nm(d)}"><img data-px loading="lazy" src="${im(d.f[0])}" alt="Detalhe da camisa ${nm(d)}"></button><div class="th">${d.f.slice(1).map((f,j)=>`<button type="button" data-m="${m}" data-f="${j+1}" aria-label="Foto ${j+2} de ${nm(d)}"><img loading="lazy" src="${im(f)}" alt=""></button>`).join('')}</div></div><div class="tx"><h2>${nm(d)}</h2><p>${d.d}</p>${sizes(d,m)}</div></section>`).join('');
-$('ex').innerHTML=D.map((d,m)=>d.f?'':`<div><h3>${nm(d)}</h3><p><a href="${wa('Oi, quero ver as fotos da '+nm(d))}">Pedir fotos pelo WhatsApp</a></p>${sizes(d,m)}</div>`).join('');
+
+const nm=d=>d.n+(d.y?' '+d.y:''),pc=q=>q.toLocaleString('pt-BR')+(q==1?' peça':' peças'),S=[],im=f=>`img/${f}.jpg`,main=D.filter(d=>d.f),tot=d=>Object.values(d.g).reduce((a,b)=>a+b,0);
+D.forEach((d,m)=>Object.entries(d.g).forEach(([s,q])=>S.push({m,s,q,v:0})));
+const faixa=d=>{const k=Object.keys(d.g);return k[0]=='PP'?'PP e 2 a 10 anos':k.length>1?k.slice(0,-1).join(', ')+' e '+k.at(-1):k[0]};
+// vitrine
+$('sg').innerHTML=main.map((d,m)=>`<section class="sl${m?'':' on'}" style="--c:${d.c};--t:${d.t}" aria-label="${nm(d)}"><img src="${im(d.f[0])}" alt="Detalhe da camisa ${nm(d)}"${m>1?' loading="lazy"':''}><div class="in"><h2>${nm(d)}</h2><p>Adidas oficial, nova. ${pc(tot(d))} em ${faixa(d)}.</p><button type="button" class="b" data-p="${m}">Escolher tamanhos</button></div></section>`).join('');
+$('rl').innerHTML=main.map((d,m)=>`<button type="button" class="${m?'':'on'}" data-s="${m}" aria-label="Ver ${nm(d)}"><img src="${im(d.f[0])}" alt=""></button>`).join('');
+let cur=0;const sg=$('sg'),h1=document.querySelector('h1'),mark=i=>{cur=i;Q('.sl').forEach((e,j)=>e.classList.toggle('on',j==i));Q('#rl button').forEach((e,j)=>{e.classList.toggle('on',j==i);if(j==i)$('rl').scrollTo({left:e.offsetLeft-80,behavior:still?'auto':'smooth'})});h1.style.color=main[i].t},
+go=i=>sg.scrollTo({left:((i+main.length)%main.length)*sg.clientWidth,behavior:still?'auto':'smooth'});
+sg.addEventListener('scroll',()=>{const i=Math.round(sg.scrollLeft/sg.clientWidth);if(i!=cur&&main[i])mark(i)},{passive:true});sg.addEventListener('keydown',e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(k){e.preventDefault();go(cur+k)}});h1.style.color=main[0].t;
+addEventListener('resize',()=>sg.scrollTo({left:cur*sg.clientWidth,behavior:'instant'}));
+// busca por tamanho
+const F=[['Todos',()=>1],...['P','M','G','GG','2GG','3GG','4GG','5GG'].map(z=>[z,s=>s==z&&1]),['Infantil',(s,m)=>D[m].k=='infantil']];let fi=0;
+const cat=()=>{const h=F[fi],a=D.map((d,m)=>[d,m,S.filter(s=>s.m==m&&h[1](s.s,m)).filter(s=>fi==0||fi==9||m<0||D[m].k!='infantil').reduce((x,s)=>x+s.q,0)]).filter(x=>x[2]);
+$('ct').textContent=pc(a.reduce((x,y)=>x+y[2],0))+' em '+a.length+(a.length>1?' modelos':' modelo');
+$('ft').innerHTML=F.map((f,i)=>`<button type="button" data-h="${i}" aria-pressed="${i==fi}">${f[0]}</button>`).join('');
+$('gr').innerHTML=a.map(([d,m,q])=>{const v=S.filter(s=>s.m==m).reduce((x,s)=>x+s.v,0);return `<button type="button" class="cd" data-p="${m}" style="--c:${d.c||'#000'}"><div class="im">${d.f?`<img loading="lazy" src="${im(d.f[0])}" alt="">`:'<div class="nf">Fotos pelo WhatsApp</div>'}${v?`<span class="ad">${v} no pedido</span>`:''}</div><h3>${nm(d)}</h3><p>${fi&&fi<9?pc(q)+' em '+h[0]:pc(q)+', '+faixa(d)}</p></button>`}).join('')};
+// produto
+let pm=0;const size=i=>{const s=S[i],l=nm(D[s.m])+' '+s.s;return `<div class="sz${fi&&F[fi][0]==s.s?' hl':''}"><b>${s.s.replace(' anos','<i>anos</i>')}<small>${pc(s.q)}</small></b><div class="q"><button type="button" data-i="${i}" data-d="-1" aria-label="Tirar 1 de ${l}">−</button><input id="q${i}" type="number" inputmode="numeric" min="0" max="${s.q}" value="${s.v}" aria-label="Quantidade de ${l}"><button type="button" data-i="${i}" data-d="1" aria-label="Somar 1 de ${l}">+</button><button type="button" class="x" data-i="${i}" data-d="10" aria-label="Somar 10 de ${l}">+10</button></div></div>`};
+const prod=m=>{pm=m;const d=D[m];$('pt').textContent=nm(d);$('ps').textContent=d.d||'Peça as fotos deste modelo pelo WhatsApp antes de fechar.';$('pg').style.setProperty('--c',d.c||'#000');
+$('pg').innerHTML=d.f?d.f.map((f,j)=>`<button type="button" data-f="${j}" aria-label="Ampliar foto ${j+1}"><img src="${im(f)}" alt="${nm(d)}, foto ${j+1}"></button>`).join(''):`<div class="nf">Fotos pelo WhatsApp<a href="${wa('Oi, quero ver as fotos da '+nm(d))}">Pedir fotos</a></div>`;
+$('ga').hidden=!d.f;$('pz').innerHTML=S.map((s,i)=>s.m==m?size(i):'').join('');up();open($('pr'));$('pg').scrollTo({left:0,behavior:'instant'})};
 const T=[['listrada-etiqueta','Jogo 1 2022','GB3487'],['dourada-etiqueta','Jogo 3 2022','GB3495'],['vermelha-etiqueta','Goleiro 2024','IV1919']];
 $('tg').innerHTML=T.map((t,i)=>`<button type="button" data-t="${i}" aria-label="Ampliar etiqueta ${t[2]}"><img loading="lazy" src="${im(t[0])}" alt="Etiqueta Adidas ${t[2]}"><b>${t[2]}</b><span>${t[1]}</span></button>`).join('');
 // pedido
-const K='galo-pedido';
-const set=(i,v)=>{S[i].v=Math.max(0,Math.min(S[i].q,Math.floor(+v)||0))};
-function up(skip){let n=0,l=[],c=-1;S.forEach((s,i)=>{if(i!==skip)$('q'+i).value=s.v;if(s.v){n+=s.v;if(c!=s.m){c=s.m;l.push('',nm(D[c]))}l.push(s.s+': '+s.v)}});
+const K='galo-pedido',set=(i,v)=>{S[i].v=Math.max(0,Math.min(S[i].q,Math.floor(+v)||0))};
+function up(skip){let n=0,l=[],c=-1;S.forEach((s,i)=>{const x=$('q'+i);if(x&&i!==skip)x.value=s.v;if(s.v){n+=s.v;if(c!=s.m){c=s.m;l.push('',nm(D[c]))}l.push(s.s+': '+s.v)}});
+const here=S.filter(s=>s.m==pm).reduce((x,s)=>x+s.v,0);$('pq').textContent=here?pc(here)+' deste modelo':'Escolha a quantidade';
 Q('[data-n]').forEach(e=>e.textContent=n?'\u00a0('+n+')':'');$('pill').classList.toggle('on',n>0);$('pill').textContent='Ver pedido, '+pc(n);
-$('li').innerHTML=n?S.map((s,i)=>s.v?`<div class="r">${D[s.m].f?`<img src="${im(D[s.m].f[0])}" alt="">`:'<i></i>'}<span><b>${s.s}</b><span>${nm(D[s.m])}</span></span><b>${s.v}</b><button type="button" data-z="${i}" aria-label="Remover ${nm(D[s.m])} ${s.s}">Remover</button></div>`:'').join(''):'<p style="padding:20px 0">Nenhuma camisa ainda. Feche e use os botões de cada tamanho para adicionar.</p>';
+$('li').innerHTML=n?S.map((s,i)=>s.v?`<div class="r">${D[s.m].f?`<img src="${im(D[s.m].f[0])}" alt="">`:'<i></i>'}<span><b>${s.s}</b><span>${nm(D[s.m])}</span></span><b>${s.v}</b><button type="button" data-z="${i}" aria-label="Remover ${nm(D[s.m])} ${s.s}">Remover</button></div>`:'').join(''):'<p style="padding:20px 0">Nenhuma camisa ainda. Feche, toque em uma camisa e escolha os tamanhos.</p>';
 $('fm').hidden=!n;const a=$('lj').value.trim(),b=$('cd').value.trim();
 $('go').href=wa(`Oi, João Gabriel.${a?' Sou da '+a+(b?', '+b:'')+'.':b?' Sou de '+b+'.':''} Quero uma proposta para estas camisas do Galo:\n${l.join('\n')}\n\nTotal: ${pc(n)}`);
 try{localStorage.setItem(K,JSON.stringify(Object.fromEntries(S.filter(s=>s.v).map(s=>[s.m+s.s,s.v]))))}catch(e){}}
 try{const o=JSON.parse(localStorage.getItem(K)||'{}');S.forEach((s,i)=>set(i,o[s.m+s.s]||0))}catch(e){}
-up();
-// fotos
+up();cat();
+// janelas e fotos
 let G=[],k=0;const show=()=>{$('bi').src=im(G[k]);$('bi').alt='Foto '+(k+1)+' de '+G.length;$('bp').hidden=$('bn').hidden=G.length<2},mv=d=>{k=(k+d+G.length)%G.length;show()},open=d=>{d.showModal();document.documentElement.classList.add('lock')};
-Q('dialog').forEach(d=>{d.addEventListener('close',()=>document.documentElement.classList.remove('lock'));d.addEventListener('click',e=>{if(e.target==d||e.target.closest('[data-x]'))d.close()})});
+Q('dialog').forEach(d=>{d.addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))document.documentElement.classList.remove('lock');cat()});d.addEventListener('click',e=>{if(e.target==d||e.target.closest('[data-x]'))d.close()})});
 $('bp').onclick=()=>mv(-1);$('bn').onclick=()=>mv(1);$('bx').addEventListener('keydown',e=>{if(e.key=='ArrowLeft')mv(-1);if(e.key=='ArrowRight')mv(1)});
-// capa
-let auto=!matchMedia('(prefers-reduced-motion:reduce)').matches,cur=0;const st=Q('#st button'),go=i=>{cur=i;st.forEach((b,j)=>b.classList.toggle('on',j==i))};
-setInterval(()=>{if(auto&&scrollY<innerHeight*.6&&!document.hidden)go((cur+1)%st.length)},3400);
-document.addEventListener('click',e=>{const t=e.target,c=s=>t.closest(s);let b;
+document.addEventListener('click',e=>{const c=s=>e.target.closest(s);let b;
 if(b=c('[data-d]')){set(b.dataset.i,S[b.dataset.i].v+ +b.dataset.d);up()}
 else if(b=c('[data-z]')){set(b.dataset.z,0);up()}
 else if(b=c('[data-open]'))open($('pd'));
-else if(b=c('[data-f]')){G=main[b.dataset.m].f;k=+b.dataset.f;show();open($('bx'))}
-else if(b=c('[data-t]')){G=T.map(t=>t[0]);k=+b.dataset.t;show();open($('bx'))}
-else if(b=c('[data-s]')){auto=false;if(b.classList.contains('on'))$('m-'+main[b.dataset.s].k).scrollIntoView();else go(+b.dataset.s)}});
+else if(b=c('[data-p]'))prod(+b.dataset.p);
+else if(b=c('[data-h]')){fi=+b.dataset.h;const x=$('ft').scrollLeft;cat();$('ft').scrollLeft=x;$('ft').children[fi].focus({preventScroll:true})}
+else if(b=c('[data-s]'))go(+b.dataset.s);
+else if(b=c('[data-g]')){const g=$('pg'),n=g.children.length,i=Math.round(g.scrollLeft/g.clientWidth);g.scrollTo({left:((i+ +b.dataset.g+n)%n)*g.clientWidth,behavior:still?'auto':'smooth'})}
+else if(b=c('[data-f]')){G=D[pm].f;k=+b.dataset.f;show();open($('bx'))}
+else if(b=c('[data-t]')){G=T.map(t=>t[0]);k=+b.dataset.t;show();open($('bx'))}});
 document.addEventListener('input',e=>{const x=e.target;if(/^q\d/.test(x.id)){set(x.id.slice(1),x.value);up(+x.id.slice(1))}else up()});
 document.addEventListener('change',()=>up());$('fm').addEventListener('submit',e=>e.preventDefault());
-// profundidade
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const P=Q('[data-px]');let w=0;const f=()=>{w=0;P.forEach(i=>{const r=i.closest('.ph,.stk').getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)i.style.transform=`translateY(${((r.top+r.height/2-innerHeight/2)/(innerHeight+r.height)*-12).toFixed(2)}%)`})};addEventListener('scroll',()=>{w||(w=requestAnimationFrame(f))},{passive:true});f()}
+if(!still){const i=document.querySelector('[data-px]');addEventListener('scroll',()=>{const r=i.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)i.style.transform=`translateY(${((r.top+r.height/2-innerHeight/2)/(innerHeight+r.height)*-14).toFixed(2)}%)`},{passive:true})}
 }</script></body></html>
