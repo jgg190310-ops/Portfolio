@@ -118,10 +118,11 @@ $('ga').hidden=!d.f;$('pz').innerHTML=S.map((s,i)=>s.m==m?size(i):'').join('');u
 const T=[['listrada-etiqueta','Jogo 1 2022','GB3487'],['dourada-etiqueta','Jogo 3 2022','GB3495'],['vermelha-etiqueta','Goleiro 2024','IV1919']];
 $('tg').innerHTML=T.map((t,i)=>`<button type="button" data-t="${i}" aria-label="Ampliar etiqueta ${t[2]}"><img loading="lazy" src="${im(t[0])}" alt="Etiqueta Adidas ${t[2]}"><b>${t[2]}</b><span>${t[1]}</span></button>`).join('');
 // pedido
+const pill=()=>$('pill').classList.toggle('on',+$('pill').dataset.v>0&&scrollY>$('topo').offsetHeight*.5);addEventListener('scroll',pill,{passive:true});
 const K='galo-pedido',set=(i,v)=>{S[i].v=Math.max(0,Math.min(S[i].q,Math.floor(+v)||0))};
 function up(skip){let n=0,l=[],c=-1;S.forEach((s,i)=>{const x=$('q'+i);if(x&&i!==skip)x.value=s.v;if(s.v){n+=s.v;if(c!=s.m){c=s.m;l.push('',nm(D[c]))}l.push(s.s+': '+s.v)}});
 const here=S.filter(s=>s.m==pm).reduce((x,s)=>x+s.v,0);$('pq').textContent=here?pc(here)+' deste modelo':'Escolha a quantidade';
-Q('[data-n]').forEach(e=>e.textContent=n?'\u00a0('+n+')':'');$('pill').classList.toggle('on',n>0);$('pill').textContent='Ver pedido, '+pc(n);
+Q('[data-n]').forEach(e=>e.textContent=n?'\u00a0('+n+')':'');$('pill').dataset.v=n;pill();$('pill').textContent='Ver pedido, '+pc(n);
 $('li').innerHTML=n?S.map((s,i)=>s.v?`<div class="r">${D[s.m].f?`<img src="${im(D[s.m].f[0])}" alt="">`:'<i></i>'}<span><b>${s.s}</b><span>${nm(D[s.m])}</span></span><b>${s.v}</b><button type="button" data-z="${i}" aria-label="Remover ${nm(D[s.m])} ${s.s}">Remover</button></div>`:'').join(''):'<p style="padding:20px 0">Nenhuma camisa ainda. Feche, toque em uma camisa e escolha os tamanhos.</p>';
 $('fm').hidden=!n;const a=$('lj').value.trim(),b=$('cd').value.trim();
 $('go').href=wa(`Oi, João Gabriel.${a?' Sou da '+a+(b?', '+b:'')+'.':b?' Sou de '+b+'.':''} Quero uma proposta para estas camisas do Galo:\n${l.join('\n')}\n\nTotal: ${pc(n)}`);
